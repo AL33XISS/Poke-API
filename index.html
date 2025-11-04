@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <div class="pokeball-bg"></div>
+    <div class="pokeball-bg"></div>
+
+    <div class="container">
+        <header>
+            <h1>PokéDex Interactiva</h1>
+            <p style="color: #fff; font-size: 1.2em;">Busca cualquier Pokémon </p>
+        </header>
+
+        <div class="search-container">
+            <div class="search-box">
+                <input type="text" id="searchInput" placeholder="Buscar Pokémon por nombre o número...">
+                <button onclick="searchPokemon()">🔍 Buscar</button>
+                <button class="random-btn" onclick="randomPokemon()">🎲 Aleatorio</button>
+            </div>
+        </div>
+
+        <div class="loading" id="loading">
+            <div class="spinner"></div>
+            <p>Buscando Pokémon...</p>
+        </div>
+
+        <div class="error" id="error"></div>
+
+        <div class="pokemon-grid" id="pokemonGrid"></div>
+    </div>
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>
